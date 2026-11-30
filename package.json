@@ -1,0 +1,7 @@
+{
+  "name": "mental-health-expansion",
+  "private": true,
+  "description": "Deck generator for the county mental-health opportunity analysis",
+  "scripts": { "deck": "node src/06_deck.js" },
+  "dependencies": { "pptxgenjs": "^3.12.0" }
+}
