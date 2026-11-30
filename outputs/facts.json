@@ -1,0 +1,406 @@
+{
+ "n_counties": 3143,
+ "adults_dep_m": 56.862461466000006,
+ "dep_rate": 0.21695251593836612,
+ "n_hpsa_counties": 2915,
+ "hpsa_pop_m": 143.93733384,
+ "hpsa_pop_share": 0.43304077290081855,
+ "unmet_m": 16.251640498,
+ "top10_unmet_share": 0.11561300535974975,
+ "n_viable": 487,
+ "unmet_top10": [
+  {
+   "name": "Los Angeles, CA",
+   "unmet": 419214.0,
+   "hpsa_share": 0.357689
+  },
+  {
+   "name": "Cook, IL",
+   "unmet": 235686.0,
+   "hpsa_share": 0.372167
+  },
+  {
+   "name": "Clark, NV",
+   "unmet": 212404.0,
+   "hpsa_share": 0.79644
+  },
+  {
+   "name": "Salt Lake, UT",
+   "unmet": 178746.0,
+   "hpsa_share": 1.0
+  },
+  {
+   "name": "Wayne, MI",
+   "unmet": 177777.0,
+   "hpsa_share": 0.650106
+  },
+  {
+   "name": "Harris, TX",
+   "unmet": 146942.0,
+   "hpsa_share": 0.345715
+  },
+  {
+   "name": "San Bernardino, CA",
+   "unmet": 140301.0,
+   "hpsa_share": 0.573682
+  },
+  {
+   "name": "Riverside, CA",
+   "unmet": 128639.0,
+   "hpsa_share": 0.410708
+  },
+  {
+   "name": "Fresno, CA",
+   "unmet": 119886.0,
+   "hpsa_share": 1.0
+  },
+  {
+   "name": "Kern, CA",
+   "unmet": 119306.0,
+   "hpsa_share": 1.0
+  }
+ ],
+ "percap_top": [
+  {
+   "name": "Logan, WV",
+   "per1k": 255.543
+  },
+  {
+   "name": "Mingo, WV",
+   "per1k": 253.308
+  },
+  {
+   "name": "Wyoming, WV",
+   "per1k": 238.716
+  },
+  {
+   "name": "Sabine, LA",
+   "per1k": 231.323
+  },
+  {
+   "name": "Bienville, LA",
+   "per1k": 230.936
+  }
+ ],
+ "opp_top10": [
+  {
+   "name": "Spokane, WA",
+   "score": 88.7,
+   "need_scale": 24.24435,
+   "supply_gap": 24.34775,
+   "prevalence": 7.94464,
+   "insured": 12.174674999999999,
+   "income": 7.48806,
+   "working_age": 12.537389999999998
+  },
+  {
+   "name": "Kenton, KY",
+   "score": 87.9,
+   "need_scale": 22.12855,
+   "supply_gap": 24.34775,
+   "prevalence": 7.671010000000001,
+   "insured": 13.0719,
+   "income": 8.31582,
+   "working_age": 12.394215
+  },
+  {
+   "name": "Kitsap, WA",
+   "score": 85.7,
+   "need_scale": 23.20235,
+   "supply_gap": 22.140475000000002,
+   "prevalence": 6.78969,
+   "insured": 11.831055000000001,
+   "income": 9.49379,
+   "working_age": 12.246255
+  },
+  {
+   "name": "Salt Lake, UT",
+   "score": 85.6,
+   "need_scale": 24.8091,
+   "supply_gap": 22.140475000000002,
+   "prevalence": 8.253260000000001,
+   "insured": 7.41648,
+   "income": 9.372810000000001,
+   "working_age": 13.57779
+  },
+  {
+   "name": "Santa Cruz, CA",
+   "score": 84.7,
+   "need_scale": 22.9876,
+   "supply_gap": 22.140475000000002,
+   "prevalence": 4.11231,
+   "insured": 11.897865,
+   "income": 9.73575,
+   "working_age": 13.79256
+  },
+  {
+   "name": "Wright, MN",
+   "score": 84.3,
+   "need_scale": 21.380850000000002,
+   "supply_gap": 24.005724999999998,
+   "prevalence": 5.61565,
+   "insured": 13.888005,
+   "income": 9.67208,
+   "working_age": 9.75978
+  },
+  {
+   "name": "Monroe, IN",
+   "score": 83.8,
+   "need_scale": 21.85015,
+   "supply_gap": 22.140475000000002,
+   "prevalence": 7.5532900000000005,
+   "insured": 12.48966,
+   "income": 4.91882,
+   "working_age": 14.847285
+  },
+  {
+   "name": "Thurston, WA",
+   "score": 83.1,
+   "need_scale": 23.4728,
+   "supply_gap": 17.68215,
+   "prevalence": 8.6112,
+   "insured": 12.346485000000001,
+   "income": 9.340969999999999,
+   "working_age": 11.69265
+  },
+  {
+   "name": "McLean, IL",
+   "score": 82.9,
+   "need_scale": 21.699025,
+   "supply_gap": 22.140475000000002,
+   "prevalence": 3.01464,
+   "insured": 13.654155,
+   "income": 8.19484,
+   "working_age": 14.222085
+  },
+  {
+   "name": "El Paso, CO",
+   "score": 82.8,
+   "need_scale": 24.498875,
+   "supply_gap": 19.758200000000002,
+   "prevalence": 6.164490000000001,
+   "insured": 9.52116,
+   "income": 9.04489,
+   "working_age": 13.773465
+  }
+ ],
+ "markets": [
+  {
+   "name": "Spokane, WA",
+   "fips": "53063",
+   "score": 88.7,
+   "depressed": 114974.0,
+   "unmet": 87380.2,
+   "hpsa_share": 1.0,
+   "hpsa_score": 19,
+   "uninsured": 0.0749738,
+   "income": 73513.0,
+   "data_year": 2023,
+   "tam": 73583164.8,
+   "sam": 24448534.7688143,
+   "som": 1163750.25499556,
+   "som_pts": 727.343909372227,
+   "ftes": 6.06119924476856,
+   "ranks": {
+    "base": 1,
+    "equal_weights": 2,
+    "need_led": 1,
+    "payer_led": 6,
+    "scale_led": 1
+   }
+  },
+  {
+   "name": "Kenton, KY",
+   "fips": "21117",
+   "score": 87.9,
+   "depressed": 34517.7,
+   "unmet": 26233.5,
+   "hpsa_share": 1.0,
+   "hpsa_score": 19,
+   "uninsured": 0.0656773,
+   "income": 79421.0,
+   "data_year": 2022,
+   "tam": 22091326.72,
+   "sam": 7627706.45868513,
+   "som": 363078.827433412,
+   "som_pts": 226.924267145883,
+   "ftes": 1.89103555954902,
+   "ranks": {
+    "base": 2,
+    "equal_weights": 1,
+    "need_led": 2,
+    "payer_led": 2,
+    "scale_led": 3
+   }
+  },
+  {
+   "name": "Kitsap, WA",
+   "fips": "53035",
+   "score": 85.7,
+   "depressed": 56241.6,
+   "unmet": 40494.0,
+   "hpsa_share": 1.0,
+   "hpsa_score": 18,
+   "uninsured": 0.0781718,
+   "income": 98546.0,
+   "data_year": 2023,
+   "tam": 35994604.8,
+   "sam": 11671381.4477815,
+   "som": 550889.204335288,
+   "som_pts": 344.305752709555,
+   "ftes": 2.86921460591296,
+   "ranks": {
+    "base": 3,
+    "equal_weights": 3,
+    "need_led": 6,
+    "payer_led": 4,
+    "scale_led": 4
+   }
+  },
+  {
+   "name": "Salt Lake, UT",
+   "fips": "49035",
+   "score": 85.6,
+   "depressed": 248258.0,
+   "unmet": 178746.0,
+   "hpsa_share": 1.0,
+   "hpsa_score": 18,
+   "uninsured": 0.119652,
+   "income": 94658.0,
+   "data_year": 2023,
+   "tam": 158885406.72,
+   "sam": 54275129.0979882,
+   "som": 2561786.09342504,
+   "som_pts": 1601.11630839065,
+   "ftes": 13.3426359032554,
+   "ranks": {
+    "base": 4,
+    "equal_weights": 5,
+    "need_led": 3,
+    "payer_led": 31,
+    "scale_led": 2
+   }
+  },
+  {
+   "name": "Santa Cruz, CA",
+   "fips": "06087",
+   "score": 84.7,
+   "depressed": 48893.7,
+   "unmet": 35203.5,
+   "hpsa_share": 1.0,
+   "hpsa_score": 18,
+   "uninsured": 0.0774052,
+   "income": 109266.0,
+   "data_year": 2023,
+   "tam": 31291960.32,
+   "sam": 10531596.8687707,
+   "som": 497091.372205977,
+   "som_pts": 310.682107628736,
+   "ftes": 2.5890175635728,
+   "ranks": {
+    "base": 5,
+    "equal_weights": 8,
+    "need_led": 13,
+    "payer_led": 3,
+    "scale_led": 5
+   }
+  }
+ ],
+ "scenarios": {
+  "Bear": {
+   "tam": 181038635.64,
+   "sam": 44082063.3690102,
+   "som": 881641.267380204,
+   "pts": 734.70105615017,
+   "ftes": 5.24786468678693
+  },
+  "Base": {
+   "tam": 321846463.36,
+   "sam": 108554348.64204,
+   "som": 5136595.75239528,
+   "pts": 3210.37234524705,
+   "ftes": 26.7531028770588
+  },
+  "Bull": {
+   "tam": 502885099,
+   "sam": 212246971.776716,
+   "som": 17394611.9923734,
+   "pts": 8697.3059961867,
+   "ftes": 86.973059961867
+  }
+ },
+ "sens_share_rev": {
+  "rows": [
+   0.02,
+   0.03,
+   0.04,
+   0.05,
+   0.06
+  ],
+  "cols": [
+   1000,
+   1200,
+   1400,
+   1600,
+   1800,
+   2000,
+   2200
+  ],
+  "vals": [
+   [
+    1605186.17262353,
+    1926223.40714823,
+    2247260.64167294,
+    2568297.87619764,
+    2889335.11072235,
+    3210372.34524705,
+    3531409.57977176
+   ],
+   [
+    2407779.25893529,
+    2889335.11072235,
+    3370890.96250941,
+    3852446.81429646,
+    4334002.66608352,
+    4815558.51787058,
+    5297114.36965764
+   ],
+   [
+    3210372.34524705,
+    3852446.81429646,
+    4494521.28334587,
+    5136595.75239528,
+    5778670.22144469,
+    6420744.69049411,
+    7062819.15954352
+   ],
+   [
+    4012965.43155882,
+    4815558.51787058,
+    5618151.60418234,
+    6420744.69049411,
+    7223337.77680587,
+    8025930.86311763,
+    8828523.9494294
+   ],
+   [
+    4815558.51787058,
+    5778670.22144469,
+    6741781.92501881,
+    7704893.62859293,
+    8668005.33216704,
+    9631117.03574116,
+    10594228.7393153
+   ]
+  ]
+ },
+ "total": {
+  "tam": 321846463.36,
+  "sam": 108554348.64204,
+  "som": 5136595.75239528,
+  "som_pts": 3210.37234524705,
+  "ftes": 26.7531028770588
+ },
+ "sens_need_seek_min": 2334816.25108877,
+ "sens_need_seek_max": 8989042.56669175
+}
